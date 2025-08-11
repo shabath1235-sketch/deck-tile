@@ -1,0 +1,40 @@
+body { font-family: Arial, sans-serif; text-align: center; background: #fff; color: #000; }
+h1, h2 { color: #333; }
+form { margin: 20px; }
+label { display: block; margin: 10px 0; font-weight: bold; }
+input, select { padding: 5px; width: 200px; border: 1px solid #000; }
+button { padding: 10px 20px; background: #4CAF50; color: white; border: none; cursor: pointer; }
+button:focus { outline: 2px solid blue; }
+#result { margin-top: 20px; font-size: 18px; color: #007BFF; }
+@media (max-width: 600px) { input, select { width: 100%; } }
+
+/* 이미지 스타일 - 크기 조정 유지 */
+img {
+    max-width: 50%; /* 화면 너비의 50%, 원하면 300px 등으로 조정 */
+    height: auto;
+    border-radius: 10px;
+    margin: 20px 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* 새 텍스트 스타일 */
+h2 {
+    color: #006400;
+    font-weight: bold;
+}
+
+/* 추가 설명 스타일 */
+#additional-info {
+    font-size: 14px;
+    color: #555;
+    margin: 20px 0;
+    padding: 10px;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}

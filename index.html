@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>얼라이브즈 데크타일 수량 계산기</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>얼라이브즈 데크타일 수량 계산기</h1>
+        <img src="deck-photo.png" alt="아름다운 데크 타일 설치 예시 사진"> <!-- 여기: .jpg → .png 변경 -->
+    </header>
+    <main>
+        <form id="calculator" aria-labelledby="calc-title">
+            <h2 id="calc-title">✔데크타일을 설치하실 공간의 면적을 기입해 주세요.</h2>
+            <label for="shape">데크 종류:</label>
+            <select id="shape">
+                <option value="square">버디(한변 30cm)</option>
+            </select><br>
+            <label for="length">가로 (cm):</label>
+            <input type="number" id="length" required aria-required="true"><br>
+            <label for="width">세로 (cm):</label>
+            <input type="number" id="width" required aria-required="true"><br>
+            <button type="button" onclick="calculate()">계산하기</button>
+        </form>
+        <div id="result" role="alert" aria-live="polite"></div>
+        <div id="additional-info">계산된 타일 수량은 타일을 절단하여 최대한 바닥에 남는 부분 없이 설치할 경우를 가정하여 안내 드리는 약간 여유가 있는 수치입니다. 수량이 애매하실 경우 무료배송 상품이니 일부 구입하셔서 설치해 보신 후 남은 공간에 맞춰 추가구매 하시는 방법도 추천 드립니다. 자세한 계산법은 상세페이지를 참고해 주시기 바랍니다.</div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
